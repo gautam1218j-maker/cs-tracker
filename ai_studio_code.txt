@@ -1,0 +1,19 @@
+{
+  "name": "CS Exec M1 Tracker",
+  "short_name": "CS M1",
+  "description": "CS Executive Module 1 June 2027 Study & Dynamic Timetable Tracker",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAAP1BMVEVhjvC+0PklY+v+/v7j6/zI2PlvmPFWhu+WtPVEee2HqfOlvvazyPfZ4/s6cux8ofIAAAAAAAAAAAAAAAAAAACMHHkKAAAAEHRSTlP/////////////////////zSGylAAAAuhJREFUeNrt2tuSqyAQQFEjIKKI//+3M8lcAgoK53hhqnY/UwlLEJrGpv3j0QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcDTAdL1VUnyGnGzfuWRDPVg1vdpJZfuhcTu/+o4TAaZ/dcmPqdex3luxDhX1uq5XYbvTAJ0S0ZjmZZ8eIhVhUzfEoCcBjEr2SkwhNN1QDOFARducAxg2eiWk33IWNQKsyAU0okaAEtkAWSNgp/8+YBAVAvrlejho83ytm0GtADJs91w3ne76xzZA9WcCFrN6dKu1VcaeqQw3CP3aQ9aAz93BhPDDAcGslma1aSkP4M2g9QZnxgXAzCbyJ0cDglk9xTKC7r0PjO/5E/0xl/GUjgYEA+Cyl1tblqWcBwj21S5/vVK1APy8RpW0NpUA/AHYb26Tq9BdAJ3M2fa3DDW7+wH+GjS2Rd7XMNhB3wuwJa/wYsa9FbO5DeCnQTmvZZ86MvTmHoAsTFJcOpFT+g5AcZq4dR6zfwGwmVBP7k6AzD38i9zTc50jEKR02bOompf4p4CUPFmaypdRrzIXP4iOlW9ky/Ki3CzB1JdKRGbTvBgJdy2gKUvm4oagqqSrTqf/eSKeB1BFB5qMx3A1oOxImYrpPkArSg71Wu+O49XvQFlZpRNW7zwFczWgqLD1nHCq23wIl9eFlslZuBssSovfbW2T7L+6HrBR3H0sd9fOvxH7Lu2GeVFwyTT+hv+EfuMoQEF5vRN7sXuCLkq+Dr/g2AUM9wCyr5j2AKq9CZB7ybcDWK7CFwIyr1m3Acq19wEyL7r1+jI/Mf+vB0R7F/nUwMw2cqBUQ2Yd70xA+/Wxx/T+2CP1F66Zn+1yvgr5r+B7IQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADnxQe0GTMPC5tY7AAAAABJRU5ErkJggg==",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
